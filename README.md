@@ -1,16 +1,20 @@
-## Hi there 👋
+[![Secret Tools • GitHub tools you didn't know existed](./secret-tools.svg)](https://secret-tools-directory.github.io/)
 
-<!--
-**secret-tools-directory/secret-tools-directory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://secret-tools-directory.github.io/"><strong>Browse the tool directory ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/channel/UCmeqtoe1V5MdYFRAW0Vv4Ug/shorts"><strong>Watch on YouTube ↗</strong></a>
+</p>
 
-Here are some ideas to get you started:
+## What can you do with it?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cut a pause out of a recording, search a scanned page, or find a file when you only remember three letters. Each Short shows a tool solving a specific problem. The directory takes you straight to the original project.
+
+**Explore** &nbsp; Developer tools · AI · Automation · Study · PDFs · Video editing
+
+<!-- secret-tools:start -->
+<!-- secret-tools:end -->
+
+---
+
+**Found a tool worth a demo?** [Send us the GitHub link](mailto:secret.tools.contact@gmail.com) and tell us what you use it for.
