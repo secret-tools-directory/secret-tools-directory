@@ -13,6 +13,12 @@ Cut a pause out of a recording, search a scanned page, or find a file when you o
 **Explore** &nbsp; Developer tools · AI · Automation · Study · PDFs · Video editing
 
 <!-- secret-tools:start -->
+## Recently featured
+
+| Repository | Topic | Featured on |
+| --- | --- | --- |
+| [`junegunn/fzf`](https://github.com/junegunn/fzf) | Terminal | 2026-12-28 |
+
 <!-- secret-tools:end -->
 
 ---
