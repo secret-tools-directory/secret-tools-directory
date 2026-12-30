@@ -17,6 +17,9 @@ Cut a pause out of a recording, search a scanned page, or find a file when you o
 
 | Repository | Topic | Featured on |
 | --- | --- | --- |
+| [`apify/crawlee-python`](https://github.com/apify/crawlee-python) | Automation | 2026-12-29 |
+| [`ntegrals/openbrowser`](https://github.com/ntegrals/openbrowser) | Automation | 2026-12-29 |
+| [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio) | Automation | 2026-12-29 |
 | [`junegunn/fzf`](https://github.com/junegunn/fzf) | Terminal | 2026-12-28 |
 
 <!-- secret-tools:end -->
