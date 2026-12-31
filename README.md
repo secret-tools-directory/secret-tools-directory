@@ -17,11 +17,12 @@ Cut a pause out of a recording, search a scanned page, or find a file when you o
 
 | Repository | Topic | Featured on |
 | --- | --- | --- |
+| [`ankitects/anki`](https://github.com/ankitects/anki) | Study | 2026-12-31 |
+| [`openai/whisper`](https://github.com/openai/whisper) | Study | 2026-12-31 |
 | [`Tencent-Hunyuan/Hunyuan3D-2`](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Image | 2026-12-30 |
 | [`apify/crawlee-python`](https://github.com/apify/crawlee-python) | Automation | 2026-12-29 |
 | [`ntegrals/openbrowser`](https://github.com/ntegrals/openbrowser) | Automation | 2026-12-29 |
 | [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio) | Automation | 2026-12-29 |
-| [`junegunn/fzf`](https://github.com/junegunn/fzf) | Terminal | 2026-12-28 |
 
 <!-- secret-tools:end -->
 
