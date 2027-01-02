@@ -21,8 +21,8 @@ Cut a pause out of a recording, search a scanned page, or find a file when you o
 | [`ShareX/ShareX`](https://github.com/ShareX/ShareX) | Creation | 2027-01-02 |
 | [`obsproject/obs-studio`](https://github.com/obsproject/obs-studio) | Creation | 2027-01-02 |
 | [`WyattBlue/auto-editor`](https://github.com/WyattBlue/auto-editor) | Creation | 2027-01-02 |
-| [`CodeWithCJ/SparkyFitness`](https://github.com/CodeWithCJ/SparkyFitness) | AI | 2027-01-01 |
-| [`0xPlaygrounds/rig`](https://github.com/0xPlaygrounds/rig) | Automation | 2027-01-01 |
+| [`ohmyzsh/ohmyzsh`](https://github.com/ohmyzsh/ohmyzsh) | Productivity | 2027-01-02 |
+| [`affaan-m/ECC`](https://github.com/affaan-m/ECC) | Productivity | 2027-01-02 |
 
 <!-- secret-tools:end -->
 
