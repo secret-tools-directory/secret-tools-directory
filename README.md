@@ -17,12 +17,12 @@ Cut a pause out of a recording, search a scanned page, or find a file when you o
 
 | Repository | Topic | Featured on |
 | --- | --- | --- |
+| [`microsoft/playwright`](https://github.com/microsoft/playwright) | Web | 2027-01-02 |
+| [`ShareX/ShareX`](https://github.com/ShareX/ShareX) | Creation | 2027-01-02 |
+| [`obsproject/obs-studio`](https://github.com/obsproject/obs-studio) | Creation | 2027-01-02 |
+| [`WyattBlue/auto-editor`](https://github.com/WyattBlue/auto-editor) | Creation | 2027-01-02 |
 | [`CodeWithCJ/SparkyFitness`](https://github.com/CodeWithCJ/SparkyFitness) | AI | 2027-01-01 |
 | [`0xPlaygrounds/rig`](https://github.com/0xPlaygrounds/rig) | Automation | 2027-01-01 |
-| [`xorbitsai/inference`](https://github.com/xorbitsai/inference) | AI | 2027-01-01 |
-| [`ankitects/anki`](https://github.com/ankitects/anki) | Study | 2026-12-31 |
-| [`openai/whisper`](https://github.com/openai/whisper) | Study | 2026-12-31 |
-| [`Tencent-Hunyuan/Hunyuan3D-2`](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Image | 2026-12-30 |
 
 <!-- secret-tools:end -->
 
